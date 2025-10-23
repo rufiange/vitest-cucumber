@@ -8,7 +8,8 @@
   },
   "exports": {
     ".": "./dist/src/module.js",
-    "./browser": "./dist/src/browser/index.js"
+    "./browser": "./dist/src/browser/index.js",
+    "./workers": "./dist/src/workers/index.js"
   },
   "types": "./dist/src/module.d.ts",
   "files": [
